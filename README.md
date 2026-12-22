@@ -81,6 +81,8 @@ LD10–LD12 repeat the mode. LD15 is on while frames are arriving and goes off a
 | `sim/` | Testbenches |
 | `constraints/` | Basys 3 pin assignments for each board |
 | `scripts/build.tcl` | Command-line build |
+| `docs/report.pdf`, `docs/report.docx` | Project report |
+| `docs/presentation.pptx` | Presentation slides |
 | `docs/images/` | Photos, flowchart and simulation output |
 
 ## Building
