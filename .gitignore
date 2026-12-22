@@ -1,0 +1,28 @@
+# Build output
+build/
+*.bit
+*.dcp
+*.rpt
+
+# Vivado projects and generated files
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+*.jou
+*.log
+*.str
+
+# Simulation output
+xsim.dir/
+*.wdb
+*.pb
+*.vcd
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
